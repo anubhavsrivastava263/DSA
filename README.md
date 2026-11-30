@@ -8,6 +8,7 @@ Leetcode
 | ------- |
 | [0001-two-sum](https://github.com/anubhavsrivastava263/DSA/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/anubhavsrivastava263/DSA/tree/master/0004-median-of-two-sorted-arrays) |
+| [0011-container-with-most-water](https://github.com/anubhavsrivastava263/DSA/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/anubhavsrivastava263/DSA/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/anubhavsrivastava263/DSA/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/anubhavsrivastava263/DSA/tree/master/0018-4sum) |
@@ -104,6 +105,7 @@ Leetcode
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/anubhavsrivastava263/DSA/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/anubhavsrivastava263/DSA/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/anubhavsrivastava263/DSA/tree/master/0018-4sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/anubhavsrivastava263/DSA/tree/master/0019-remove-nth-node-from-end-of-list) |
@@ -139,6 +141,7 @@ Leetcode
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/anubhavsrivastava263/DSA/tree/master/0011-container-with-most-water) |
 | [0680-valid-palindrome-ii](https://github.com/anubhavsrivastava263/DSA/tree/master/0680-valid-palindrome-ii) |
 | [0881-boats-to-save-people](https://github.com/anubhavsrivastava263/DSA/tree/master/0881-boats-to-save-people) |
 | [1903-largest-odd-number-in-string](https://github.com/anubhavsrivastava263/DSA/tree/master/1903-largest-odd-number-in-string) |
