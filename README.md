@@ -33,6 +33,7 @@ Leetcode
 | [0216-combination-sum-iii](https://github.com/anubhavsrivastava263/DSA/tree/master/0216-combination-sum-iii) |
 | [0219-contains-duplicate-ii](https://github.com/anubhavsrivastava263/DSA/tree/master/0219-contains-duplicate-ii) |
 | [0238-product-of-array-except-self](https://github.com/anubhavsrivastava263/DSA/tree/master/0238-product-of-array-except-self) |
+| [0287-find-the-duplicate-number](https://github.com/anubhavsrivastava263/DSA/tree/master/0287-find-the-duplicate-number) |
 | [0347-top-k-frequent-elements](https://github.com/anubhavsrivastava263/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0560-subarray-sum-equals-k](https://github.com/anubhavsrivastava263/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0658-find-k-closest-elements](https://github.com/anubhavsrivastava263/DSA/tree/master/0658-find-k-closest-elements) |
@@ -51,6 +52,7 @@ Leetcode
 | [0035-search-insert-position](https://github.com/anubhavsrivastava263/DSA/tree/master/0035-search-insert-position) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/anubhavsrivastava263/DSA/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0209-minimum-size-subarray-sum](https://github.com/anubhavsrivastava263/DSA/tree/master/0209-minimum-size-subarray-sum) |
+| [0287-find-the-duplicate-number](https://github.com/anubhavsrivastava263/DSA/tree/master/0287-find-the-duplicate-number) |
 | [0367-valid-perfect-square](https://github.com/anubhavsrivastava263/DSA/tree/master/0367-valid-perfect-square) |
 | [0658-find-k-closest-elements](https://github.com/anubhavsrivastava263/DSA/tree/master/0658-find-k-closest-elements) |
 | [1901-find-a-peak-element-ii](https://github.com/anubhavsrivastava263/DSA/tree/master/1901-find-a-peak-element-ii) |
@@ -119,6 +121,7 @@ Leetcode
 | [0143-reorder-list](https://github.com/anubhavsrivastava263/DSA/tree/master/0143-reorder-list) |
 | [0151-reverse-words-in-a-string](https://github.com/anubhavsrivastava263/DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0160-intersection-of-two-linked-lists](https://github.com/anubhavsrivastava263/DSA/tree/master/0160-intersection-of-two-linked-lists) |
+| [0287-find-the-duplicate-number](https://github.com/anubhavsrivastava263/DSA/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/anubhavsrivastava263/DSA/tree/master/0344-reverse-string) |
 | [0567-permutation-in-string](https://github.com/anubhavsrivastava263/DSA/tree/master/0567-permutation-in-string) |
 | [0658-find-k-closest-elements](https://github.com/anubhavsrivastava263/DSA/tree/master/0658-find-k-closest-elements) |
@@ -268,6 +271,7 @@ Leetcode
 | [0090-subsets-ii](https://github.com/anubhavsrivastava263/DSA/tree/master/0090-subsets-ii) |
 | [0136-single-number](https://github.com/anubhavsrivastava263/DSA/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/anubhavsrivastava263/DSA/tree/master/0231-power-of-two) |
+| [0287-find-the-duplicate-number](https://github.com/anubhavsrivastava263/DSA/tree/master/0287-find-the-duplicate-number) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/anubhavsrivastava263/DSA/tree/master/2220-minimum-bit-flips-to-convert-number) |
 ## Depth-First Search
 |  |
@@ -348,4 +352,12 @@ Leetcode
 | ------- |
 | [0020-valid-parentheses](https://github.com/anubhavsrivastava263/DSA/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/anubhavsrivastava263/DSA/tree/master/0022-generate-parentheses) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/anubhavsrivastava263/DSA/tree/master/0287-find-the-duplicate-number) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/anubhavsrivastava263/DSA/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
