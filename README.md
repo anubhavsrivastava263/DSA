@@ -34,6 +34,7 @@ Leetcode
 | [0219-contains-duplicate-ii](https://github.com/anubhavsrivastava263/DSA/tree/master/0219-contains-duplicate-ii) |
 | [0238-product-of-array-except-self](https://github.com/anubhavsrivastava263/DSA/tree/master/0238-product-of-array-except-self) |
 | [0287-find-the-duplicate-number](https://github.com/anubhavsrivastava263/DSA/tree/master/0287-find-the-duplicate-number) |
+| [0303-range-sum-query-immutable](https://github.com/anubhavsrivastava263/DSA/tree/master/0303-range-sum-query-immutable) |
 | [0347-top-k-frequent-elements](https://github.com/anubhavsrivastava263/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0560-subarray-sum-equals-k](https://github.com/anubhavsrivastava263/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0658-find-k-closest-elements](https://github.com/anubhavsrivastava263/DSA/tree/master/0658-find-k-closest-elements) |
@@ -296,6 +297,7 @@ Leetcode
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/anubhavsrivastava263/DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/anubhavsrivastava263/DSA/tree/master/0238-product-of-array-except-self) |
+| [0303-range-sum-query-immutable](https://github.com/anubhavsrivastava263/DSA/tree/master/0303-range-sum-query-immutable) |
 | [0560-subarray-sum-equals-k](https://github.com/anubhavsrivastava263/DSA/tree/master/0560-subarray-sum-equals-k) |
 ## Sliding Window
 |  |
@@ -338,6 +340,7 @@ Leetcode
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/anubhavsrivastava263/DSA/tree/master/0155-min-stack) |
+| [0303-range-sum-query-immutable](https://github.com/anubhavsrivastava263/DSA/tree/master/0303-range-sum-query-immutable) |
 ## Database
 |  |
 | ------- |
