@@ -39,6 +39,7 @@ Leetcode
 | [0347-top-k-frequent-elements](https://github.com/anubhavsrivastava263/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0525-contiguous-array](https://github.com/anubhavsrivastava263/DSA/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/anubhavsrivastava263/DSA/tree/master/0560-subarray-sum-equals-k) |
+| [0643-maximum-average-subarray-i](https://github.com/anubhavsrivastava263/DSA/tree/master/0643-maximum-average-subarray-i) |
 | [0658-find-k-closest-elements](https://github.com/anubhavsrivastava263/DSA/tree/master/0658-find-k-closest-elements) |
 | [0682-baseball-game](https://github.com/anubhavsrivastava263/DSA/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/anubhavsrivastava263/DSA/tree/master/0735-asteroid-collision) |
@@ -313,6 +314,7 @@ Leetcode
 | [0209-minimum-size-subarray-sum](https://github.com/anubhavsrivastava263/DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0219-contains-duplicate-ii](https://github.com/anubhavsrivastava263/DSA/tree/master/0219-contains-duplicate-ii) |
 | [0567-permutation-in-string](https://github.com/anubhavsrivastava263/DSA/tree/master/0567-permutation-in-string) |
+| [0643-maximum-average-subarray-i](https://github.com/anubhavsrivastava263/DSA/tree/master/0643-maximum-average-subarray-i) |
 | [0658-find-k-closest-elements](https://github.com/anubhavsrivastava263/DSA/tree/master/0658-find-k-closest-elements) |
 ## Dancing Links
 |  |
