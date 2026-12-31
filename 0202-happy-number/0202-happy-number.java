@@ -14,8 +14,8 @@ class Solution {
 
         while(fast!=1){
             slow=fun(slow);
-            fast=fun(fast);
-            fast=fun(fast);
+            fast=fun(fun(fast));
+           
 
             if(slow==fast && slow!=1) return false;
 
